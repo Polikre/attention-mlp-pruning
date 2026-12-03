@@ -1,0 +1,37 @@
+{
+  "python": "3.12.16",
+  "torch": "2.15.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "threads": 4,
+  "device": "cpu",
+  "train_windows": 31370,
+  "val_windows": 3485,
+  "vocab": 65,
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "runs": [
+    {
+      "seed": 17,
+      "initial_loss": 4.355230047370987,
+      "baseline_loss": 2.0815871196292566,
+      "train_seconds": 5.397982917000263,
+      "total_seconds": 41.905695166999976,
+      "parameters": 64481
+    },
+    {
+      "seed": 29,
+      "initial_loss": 4.308908720303813,
+      "baseline_loss": 2.1063469797843157,
+      "train_seconds": 5.2052846249998765,
+      "total_seconds": 41.343041999999514,
+      "parameters": 64481
+    },
+    {
+      "seed": 43,
+      "initial_loss": 4.330026753013753,
+      "baseline_loss": 2.141623741379769,
+      "train_seconds": 5.21737366599973,
+      "total_seconds": 40.421723125000426,
+      "parameters": 64481
+    }
+  ]
+}
